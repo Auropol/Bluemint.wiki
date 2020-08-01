@@ -95,8 +95,7 @@ Then you can **add other methods** to the code that will be converted to String 
 
 Finally, we can output the result by **using** a method that **outputs** the String into a console. We will use `System.out.println()` method for that, but you can generate a JPanel and output the String to it:
 
-
-`       System.out.println("YEAR" + " " + String.valueOf(numYear) + " " + pers + " " + wor + " " + name + " " + "'s" + " " + lo  + " "+ "." + " " + "The" 
+       System.out.println("YEAR" + " " + String.valueOf(numYear) + " " + pers + " " + wor + " " + name + " " + "'s" + " " + lo  + " "+ "." + " " + "The" 
         + " " + lo + " " + "contains" + " " + " " + "this :");
 
         System.out.println(initWor + " "  + pers+ " " + wor + " " + name+ " " + ".");
@@ -108,17 +107,23 @@ Finally, we can output the result by **using** a method that **outputs** the Str
 
         System.out.println("I wonder,"+ " " + wonde + " ");`
 
+
+
         `" "` is used because Strings do not use whitespace characters for seperating when added toegether.
 
 And finally, **add** the last bracelets that mark the end of `public static void main(String[] args) {` and `public class Storyteller {` : 
           
-         `}}`
+         }}
 
 And that is it ! All the documented code used in the wiki is **availible in** the Bluemint Project repository. 
 
 For more documentation of Bluemint Project, **visit** other pages that are directly linked to this one.
 
 * List of pages on this wiki
+
+**[Home page](https://github.com/Auropol/Bluemint/wiki/Introduction-to-Bluemint)**
+
+* Bluemint repository link : **[Bluemint repository](https://github.com/Auropol/Bluemint/)**
 
 
           
