@@ -80,15 +80,45 @@ After that, **add arrays** that contain values that you will then pick from the 
 `final` is for defining that this value can equal only this function/field, which means you don't need to use it, and you can replace the `String[]` by any data value that you want, but remember to **convert** them to a **String**, same with `String`  in `createArrayString()`  function, (if `String[]`is changed to `long[]` for example, then `createArrayString()` will be changed to `createArrayLong()`).
 
 Then you can **add other methods** to the code that will be converted to String which are not arrays, in my case it is:
-        `final int numYear = Wrapper.wrap().pickRandomlyFromRange(2069, 3969); // pickRandomlyFromRange() is used for picking random numbers from an 
-        integer array that contains numbers from minimal defined integer to maximal defined integer
+
+        final int numYear = Wrapper.wrap().pickRandomlyFromRange(2069, 3969);
 
         final int numPlanet = Wrapper.wrap().pickRandomlyFromRange(1, 9);
 
-        final String name = RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(false) + RandStream.generateRandomLetter(false) + RandStream.generateRandomLetter(false); // generateRandomLetter() is used for generating random characters from an english alphabet, boolean uppercase defines if the character should be uppercase.
+        final String name = RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(false) + RandStream.generateRandomLetter(false) + RandStream.generateRandomLetter(false);
 
         final String planetName = RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + Wrapper.wrap().pickRandomlyFromRange(1, 20000);
 
-        final String starName = RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + Wrapper.wrap().pickRandomlyFromRange(1, 20000) + RandStream.generateRandomLetter(false);
+        final String starName = RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + RandStream.generateRandomLetter(true) + Wrapper.wrap().pickRandomlyFromRange(1, 20000) + RandStream.generateRandomLetter(false);`
+`pickRandomlyFromRange()` is used for picking random numbers from an 
+        integer array that contains numbers from minimal defined integer to maximal defined integer and `generateRandomLetter()` is used for generating random characters from an english alphabet, boolean uppercase defines if the character should be uppercase.
+
+Finally, we can output the result by **using** a method that **outputs** the String into a console. We will use `System.out.println()` method for that, but you can generate a JPanel and output the String to it:
 
 
+`       System.out.println("YEAR" + " " + String.valueOf(numYear) + " " + pers + " " + wor + " " + name + " " + "'s" + " " + lo  + " "+ "." + " " + "The" 
+        + " " + lo + " " + "contains" + " " + " " + "this :");
+
+        System.out.println(initWor + " "  + pers+ " " + wor + " " + name+ " " + ".");
+
+        System.out.println(arrivalL+ " " + starName+ " " + "which is a "+ " " +  starClas+ " " + likeSta+ " " + ".");
+
+        System.out.println("This star system has"+ " " + String.valueOf(numPlanet)+ " " + "planets" + " "+ "and we want to land on the"+ " " + planeClas 
+        + " "+ "which we named" + " " + planetName + " "+ "because" + " "+ landingCaus + " "+ ".");
+
+        System.out.println("I wonder,"+ " " + wonde + " ");`
+
+        `" "` is used because Strings do not use whitespace characters for seperating when added toegether.
+
+And finally, **add** the last bracelets that mark the end of `public static void main(String[] args) {` and `public class Storyteller {` : 
+          
+         `}}`
+
+And that is it ! All the documented code used in the wiki is **availible in** the Bluemint Project repository. 
+
+For more documentation of Bluemint Project, **visit** other pages that are directly linked to this one.
+
+* List of pages on this wiki
+
+
+          
