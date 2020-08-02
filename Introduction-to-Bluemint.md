@@ -93,6 +93,29 @@ Then you can **add other methods** to the code that will be converted to String 
 `pickRandomlyFromRange()` is used for picking random numbers from an 
         integer array that contains numbers from minimal defined integer to maximal defined integer and `generateRandomLetter()` is used for generating random characters from an english alphabet, boolean uppercase defines if the character should be uppercase.
 
+Then pick the strings from array by **adding** Strings that are **using** `pickFrom()` method imported from RandStream (you can also use `pickGradientlyFrom()` method, but this method picks values in order from first to last):
+
+
+        String pers = RandStream.pickFrom(person);
+
+        String wor = RandStream.pickFrom(work);
+
+        String lo = RandStream.pickFrom(log);
+
+        String initWor = RandStream.pickFrom(initWord);
+
+        String arrivalL = RandStream.pickFrom(arrival);
+
+        String starClas = RandStream.pickFrom(starClass);
+
+        String likeSta = RandStream.pickFrom(likeStar);
+
+        String planeClas = RandStream.pickFrom(planetClass);
+
+        String landingCaus = RandStream.pickFrom(landingCause);
+
+        String wonde = RandStream.pickFrom(wonder);` 
+
 Finally, we can output the result by **using** a method that **outputs** the String into a console. We will use `System.out.println()` method for that, but you can generate a JPanel and output the String to it:
 
        System.out.println("YEAR" + " " + String.valueOf(numYear) + " " + pers + " " + wor + " " + name + " " + "'s" + " " + lo  + " "+ "." + " " + "The" 
